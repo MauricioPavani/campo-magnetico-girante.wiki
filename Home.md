@@ -1,6 +1,6 @@
 # Lista de Tarefas
 
--[ ] Estator
+  - [ ] Estator
 > - [ ] Gerar estator
 > - [ ] Gerar enrolamentos
 > - [ ] Plotar estator
